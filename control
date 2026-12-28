@@ -1,0 +1,9 @@
+Package: com.larp.robuxvisual
+Name: RobuxVisual
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Visual Robux balance spoofer
+Maintainer: User
+Author: User
+Section: Tweaks
+Depends: mobilesubstrate
